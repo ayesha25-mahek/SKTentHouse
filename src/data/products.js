@@ -1,0 +1,17 @@
+export const products = [
+  { id: 1, name: 'Round Dining Tables', price: 800, unit: 'per set', image: '/items/item-1.jpg', description: 'Beautiful round dining tables for guests.' },
+  { id: 2, name: 'Stage Decor', price: 5000, unit: 'per setup', image: '/items/item-2.jpg', description: 'Premium stage decorations for weddings and events.' },
+  { id: 3, name: 'Tent', price: 15000, unit: 'per event', image: '/items/item-3.jpg', description: 'Grand outdoor tent setups.' },
+  { id: 4, name: 'Short Tables', price: 400, unit: 'per piece', image: '/items/item-4.jpg', description: 'Convenient short tables for varied uses.' },
+  { id: 5, name: 'Meethe ke Degh', price: 1200, unit: 'per piece', image: '/items/item-5.jpg', description: 'Traditional large dessert cooking pots.' },
+  { id: 6, name: 'Utensils', price: 500, unit: 'per set', image: '/items/item-6.jpg', description: 'Complete high-quality dining utensil sets.' },
+  { id: 7, name: 'Ceiling', price: 3000, unit: 'per setup', image: '/items/item-7.jpg', description: 'Beautiful decorative ceiling designs for tents.' },
+  { id: 8, name: 'Stylish Roof', price: 4000, unit: 'per setup', image: '/items/item-8.jpg', description: 'Elegant roofing structures for outdoor events.' },
+  { id: 9, name: 'Table Fans', price: 200, unit: 'per piece', image: '/items/item-9.jpg', description: 'Table fans to keep your guests cool.' },
+  { id: 10, name: 'Coolers', price: 800, unit: 'per piece', image: '/items/item-10.jpg', description: 'Large air coolers for outdoor/indoor comfort.' },
+  { id: 11, name: 'Couple Sofa Chair', price: 1500, unit: 'per pair', image: '/items/item-11.jpg', description: 'Special grand sofa chairs for the couple.' },
+  { id: 12, name: 'Sofa Chairs', price: 500, unit: 'per piece', image: '/items/item-12.jpg', description: 'Comfortable individual sofa chairs.' },
+  { id: 13, name: 'Chairs', price: 150, unit: 'per piece', image: '/items/item-13.jpg', description: 'Standard high-quality party chairs.' },
+  { id: 14, name: 'Degchi Handi', price: 400, unit: 'per piece', image: '/items/item-14.jpg', description: 'Traditional cooking vessels for biryani and curries.' },
+  { id: 15, name: 'Bagona and Lagans', price: 600, unit: 'per piece', image: '/items/item-15.jpg', description: 'Large pots for bulk cooking and serving.' },
+];
