@@ -80,10 +80,10 @@ const LandingPage = () => {
           variants={staggerContainer}
           className="relative z-20 text-center px-4 max-w-4xl mx-auto"
         >
-          <motion.h1 variants={scaleUp} className="text-5xl md:text-7xl font-extrabold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-gold via-yellow-200 to-gold drop-shadow-2xl filter drop-shadow-[0_0_15px_rgba(251,191,36,0.3)]">
+          <motion.h1 variants={scaleUp} className="text-4xl md:text-6xl font-extrabold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-gold via-yellow-200 to-gold drop-shadow-2xl filter drop-shadow-[0_0_15px_rgba(251,191,36,0.3)]">
             S.K Tent House
           </motion.h1>
-          <motion.p variants={fadeInUp} className="text-xl md:text-3xl mb-10 text-gray-100 font-light tracking-wide max-w-2xl mx-auto">
+          <motion.p variants={fadeInUp} className="text-lg md:text-2xl mb-8 text-gray-100 font-light tracking-wide max-w-2xl mx-auto">
             "All Events, Party Orders & Stage Decoration Available"
           </motion.p>
           <motion.div variants={fadeInUp} className="flex flex-col sm:flex-row justify-center gap-6">
@@ -107,8 +107,8 @@ const LandingPage = () => {
           variants={staggerContainer}
           className="max-w-4xl mx-auto relative z-10 bg-navy-light/40 backdrop-blur-xl border border-white/5 p-10 md:p-16 rounded-[2rem] shadow-[0_8px_32px_0_rgba(0,0,0,0.3)] text-center"
         >
-          <motion.h2 variants={slideInLeft} className="text-3xl md:text-5xl font-bold mb-8 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">Making Your Events Memorable</motion.h2>
-          <motion.p variants={slideInRight} className="text-xl text-gray-300 leading-relaxed font-light">
+          <motion.h2 variants={slideInLeft} className="text-2xl md:text-4xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">Making Your Events Memorable</motion.h2>
+          <motion.p variants={slideInRight} className="text-lg md:text-xl text-gray-300 leading-relaxed font-light">
             At <span className="text-gold font-medium">S.K Tent House</span>, we specialize in bringing your vision to life. Whether it's a grand wedding, an intimate party, or a corporate event, we ensure everything is perfectly arranged and beautifully decorated so you can focus on celebrating.
           </motion.p>
         </motion.div>
@@ -124,8 +124,8 @@ const LandingPage = () => {
           variants={staggerContainer}
           className="max-w-7xl mx-auto relative z-10"
         >
-          <motion.div variants={fadeInUp} className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
-            <h2 className="text-4xl md:text-5xl font-bold text-white">Our <span className="text-gold">Services</span> & Items</h2>
+          <motion.div variants={fadeInUp} className="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 gap-4">
+            <h2 className="text-3xl md:text-4xl font-bold text-white">Our <span className="text-gold">Services</span> & Items</h2>
             <div className="flex items-center text-gold bg-gold/10 px-4 py-2 rounded-full font-medium animate-pulse border border-gold/20 backdrop-blur-md">
               Swipe to explore <ArrowRight size={18} className="ml-2" />
             </div>
@@ -139,9 +139,9 @@ const LandingPage = () => {
                   <img src={item.image} alt={item.name} className="w-full h-full object-cover group-hover:scale-110 transition duration-700 ease-in-out" />
                   <span className="absolute inset-0 flex justify-center items-center text-xs text-gray-500 -z-10">Missing {item.image}</span>
                 </div>
-                <div className="p-8 relative z-20 bg-gradient-to-b from-transparent to-navy/90">
-                  <h3 className="text-2xl font-semibold mb-3 text-white group-hover:text-gold transition-colors">{item.name}</h3>
-                  <p className="text-gold font-bold text-xl mb-6">₹{item.price} <span className="text-sm font-normal text-gray-400">{item.unit}</span></p>
+                <div className="p-6 relative z-20 bg-gradient-to-b from-transparent to-navy/90">
+                  <h3 className="text-xl font-semibold mb-2 text-white group-hover:text-gold transition-colors">{item.name}</h3>
+                  <p className="text-gold font-bold text-lg mb-5">₹{item.price} <span className="text-sm font-normal text-gray-400">{item.unit}</span></p>
                   <Link to="/products" className="block w-full text-center py-3 bg-white/5 backdrop-blur-md border border-white/10 text-white rounded-xl hover:bg-gold hover:text-navy hover:border-gold transition-all duration-300 font-semibold shadow-lg">
                     View Details
                   </Link>
@@ -162,8 +162,8 @@ const LandingPage = () => {
           variants={staggerContainer}
           className="max-w-7xl mx-auto relative z-10"
         >
-          <motion.div variants={fadeInUp} className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold to-white inline-block">Event Gallery</h2>
+          <motion.div variants={fadeInUp} className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-gold to-white inline-block">Event Gallery</h2>
             <div className="w-24 h-1 bg-gradient-to-r from-gold to-transparent mx-auto mt-6 rounded-full"></div>
           </motion.div>
           <motion.div variants={staggerContainer} className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
@@ -188,16 +188,16 @@ const LandingPage = () => {
           variants={staggerContainer}
           className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 relative z-10"
         >
-          <motion.div variants={slideInLeft} className="bg-navy/40 backdrop-blur-md p-10 rounded-3xl border border-white/5 shadow-xl">
-            <h3 className="text-3xl font-bold text-gold mb-8 flex items-center gap-3"><PhoneCall size={28}/> Contact Us</h3>
-            <p className="text-2xl text-white mb-2 font-medium">Md. Aziz Ahmed</p>
-            <p className="text-gray-400 mb-8 font-light text-lg">Business Owner</p>
-            <div className="space-y-6 mb-10">
-              <a href="tel:7799108588" className="flex items-center text-xl hover:text-gold transition group">
-                <span className="font-semibold w-24 text-gray-300 group-hover:text-gold transition">Cell 1:</span> <span className="bg-white/5 px-4 py-2 rounded-lg border border-white/5 group-hover:border-gold/30 transition">7799108588</span>
+          <motion.div variants={slideInLeft} className="bg-navy/40 backdrop-blur-md p-8 md:p-10 rounded-3xl border border-white/5 shadow-xl">
+            <h3 className="text-2xl md:text-3xl font-bold text-gold mb-6 flex items-center gap-3"><PhoneCall size={24}/> Contact Us</h3>
+            <p className="text-xl text-white mb-2 font-medium">Md. Aziz Ahmed</p>
+            <p className="text-gray-400 mb-6 font-light text-base md:text-lg">Business Owner</p>
+            <div className="space-y-4 mb-8">
+              <a href="tel:7799108588" className="flex items-center text-lg md:text-xl hover:text-gold transition group">
+                <span className="font-semibold w-20 md:w-24 text-gray-300 group-hover:text-gold transition">Cell 1:</span> <span className="bg-white/5 px-3 py-2 rounded-lg border border-white/5 group-hover:border-gold/30 transition">7799108588</span>
               </a>
-              <a href="tel:9000912108" className="flex items-center text-xl hover:text-gold transition group">
-                <span className="font-semibold w-24 text-gray-300 group-hover:text-gold transition">Cell 2:</span> <span className="bg-white/5 px-4 py-2 rounded-lg border border-white/5 group-hover:border-gold/30 transition">9000912108</span>
+              <a href="tel:9000912108" className="flex items-center text-lg md:text-xl hover:text-gold transition group">
+                <span className="font-semibold w-20 md:w-24 text-gray-300 group-hover:text-gold transition">Cell 2:</span> <span className="bg-white/5 px-3 py-2 rounded-lg border border-white/5 group-hover:border-gold/30 transition">9000912108</span>
               </a>
             </div>
             
@@ -213,10 +213,10 @@ const LandingPage = () => {
               Chat on WhatsApp
             </a>
           </motion.div>
-          <motion.div variants={slideInRight} className="bg-navy/40 backdrop-blur-md p-10 rounded-3xl border border-white/5 shadow-xl">
-            <h3 className="text-3xl font-bold text-gold mb-8 flex items-center gap-3"><MapPin size={28} /> Location</h3>
-            <div className="bg-white/5 p-6 rounded-2xl border border-white/5 mb-8">
-              <p className="text-gray-200 text-xl leading-relaxed">
+          <motion.div variants={slideInRight} className="bg-navy/40 backdrop-blur-md p-8 md:p-10 rounded-3xl border border-white/5 shadow-xl">
+            <h3 className="text-2xl md:text-3xl font-bold text-gold mb-6 flex items-center gap-3"><MapPin size={24} /> Location</h3>
+            <div className="bg-white/5 p-5 md:p-6 rounded-2xl border border-white/5 mb-6">
+              <p className="text-gray-200 text-lg md:text-xl leading-relaxed">
                 H.No. 12-82/1,<br/>
                 Srinagar Colony, Opp. Krishnaveni School,<br/>
                 Patancheru, Sangareddy Dist,<br/>

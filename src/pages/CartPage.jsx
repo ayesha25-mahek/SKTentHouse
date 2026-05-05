@@ -12,8 +12,8 @@ const CartPage = () => {
         <div className="w-24 h-24 bg-navy-lighter rounded-full flex items-center justify-center mb-6">
           <ShoppingCart className="w-12 h-12 text-gray-500" />
         </div>
-        <h2 className="text-2xl font-bold mb-4">Your cart is empty</h2>
-        <p className="text-gray-400 mb-8">Looks like you haven't added any items yet.</p>
+        <h2 className="text-xl md:text-2xl font-bold mb-4">Your cart is empty</h2>
+        <p className="text-sm md:text-base text-gray-400 mb-8">Looks like you haven't added any items yet.</p>
         <Link to="/products" className="bg-gold text-navy px-8 py-3 rounded-full font-semibold hover:bg-yellow-400 transition">
           Browse Products
         </Link>
@@ -29,7 +29,7 @@ const CartPage = () => {
         <button onClick={() => navigate(-1)} className="mr-4 hover:text-gold transition">
           <ArrowLeft size={24} />
         </button>
-        <h1 className="text-3xl font-bold">Your Cart</h1>
+        <h1 className="text-2xl md:text-3xl font-bold">Your Cart</h1>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -39,8 +39,8 @@ const CartPage = () => {
               <img src={item.image} alt={item.name} className="w-24 h-24 object-cover rounded-xl shadow-md" />
               
               <div className="flex-grow">
-                <h3 className="font-semibold text-lg">{item.name}</h3>
-                <p className="text-gold font-bold">₹{item.price}</p>
+                <h3 className="font-semibold text-base md:text-lg">{item.name}</h3>
+                <p className="text-gold font-bold text-sm md:text-base">₹{item.price}</p>
               </div>
 
               <div className="flex flex-col items-end gap-3">
@@ -72,10 +72,10 @@ const CartPage = () => {
         </div>
 
         <div className="lg:col-span-1">
-          <div className="bg-navy/40 backdrop-blur-xl p-8 rounded-3xl border border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.3)] sticky top-28">
-            <h3 className="text-2xl font-bold mb-6 border-b border-white/10 pb-4 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">Bill Summary</h3>
+          <div className="bg-navy/40 backdrop-blur-xl p-6 md:p-8 rounded-3xl border border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.3)] sticky top-28">
+            <h3 className="text-xl md:text-2xl font-bold mb-6 border-b border-white/10 pb-4 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">Bill Summary</h3>
             
-            <div className="space-y-3 mb-6">
+            <div className="space-y-3 mb-6 text-sm md:text-base">
               <div className="flex justify-between text-gray-300">
                 <span>Items Total</span>
                 <span>₹{cartTotal}</span>
@@ -88,15 +88,15 @@ const CartPage = () => {
             
             <div className="border-t border-white/10 pt-6 mb-8">
               <div className="flex justify-between items-end">
-                <span className="text-lg font-bold text-white">Grand Total</span>
-                <span className="text-3xl font-extrabold text-gold drop-shadow-[0_0_10px_rgba(251,191,36,0.3)]">₹{cartTotal}</span>
+                <span className="text-base md:text-lg font-bold text-white">Grand Total</span>
+                <span className="text-2xl md:text-3xl font-extrabold text-gold drop-shadow-[0_0_10px_rgba(251,191,36,0.3)]">₹{cartTotal}</span>
               </div>
               <p className="text-xs text-gray-400 mt-2 text-right">*Estimated total</p>
             </div>
 
             <Link 
               to="/checkout"
-              className="w-full py-4 bg-gradient-to-r from-gold to-yellow-400 text-navy rounded-xl font-extrabold text-lg hover:shadow-[0_0_20px_rgba(251,191,36,0.4)] transition-all transform hover:-translate-y-1 flex items-center justify-center"
+              className="w-full py-4 bg-gradient-to-r from-gold to-yellow-400 text-navy rounded-xl font-extrabold text-base md:text-lg hover:shadow-[0_0_20px_rgba(251,191,36,0.4)] transition-all transform hover:-translate-y-1 flex items-center justify-center"
             >
               Proceed to Checkout
             </Link>

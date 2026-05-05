@@ -48,11 +48,11 @@ const ProductsPage = () => {
         initial="hidden"
         animate="visible"
         variants={staggerContainer}
-        className="flex flex-col md:flex-row justify-between items-start md:items-center mb-12 border-b border-white/10 pb-6 gap-4"
+        className="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 border-b border-white/10 pb-6 gap-4"
       >
-        <motion.h1 variants={fadeInUp} className="text-4xl md:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-gold">All Items & Services</motion.h1>
-        <motion.div variants={fadeInUp}>
-          <Link to="/cart" className="bg-gradient-to-r from-gold to-yellow-400 text-navy px-6 py-3 rounded-xl font-bold hover:shadow-[0_0_20px_rgba(251,191,36,0.4)] transition-all transform hover:-translate-y-1 flex items-center gap-3">
+        <motion.h1 variants={fadeInUp} className="text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-gold">All Items & Services</motion.h1>
+        <motion.div variants={fadeInUp} className="w-full md:w-auto">
+          <Link to="/cart" className="bg-gradient-to-r from-gold to-yellow-400 text-navy px-6 py-3 rounded-xl font-bold hover:shadow-[0_0_20px_rgba(251,191,36,0.4)] transition-all transform hover:-translate-y-1 flex items-center justify-center md:justify-start gap-3 w-full md:w-auto">
             <ShoppingCart size={20} /> View Cart
           </Link>
         </motion.div>
@@ -71,12 +71,12 @@ const ProductsPage = () => {
               <img src={product.image} alt={product.name} className="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out" />
             </div>
             
-            <div className="p-8 flex flex-col flex-grow justify-between bg-gradient-to-b from-transparent to-navy/40">
+            <div className="p-6 md:p-8 flex flex-col flex-grow justify-between bg-gradient-to-b from-transparent to-navy/40">
               <div>
-                <h2 className="text-2xl font-bold mb-3 text-white group-hover:text-gold transition-colors">{product.name}</h2>
-                <p className="text-gray-400 mb-6 font-light leading-relaxed">{product.description}</p>
-                <div className="text-3xl font-extrabold text-gold mb-8 flex items-baseline gap-2">
-                  ₹{product.price} <span className="text-sm font-medium text-gray-500 uppercase tracking-wider">{product.unit}</span>
+                <h2 className="text-xl md:text-2xl font-bold mb-2 text-white group-hover:text-gold transition-colors">{product.name}</h2>
+                <p className="text-gray-400 mb-5 text-sm md:text-base font-light leading-relaxed">{product.description}</p>
+                <div className="text-2xl md:text-3xl font-extrabold text-gold mb-6 flex items-baseline gap-2">
+                  ₹{product.price} <span className="text-xs md:text-sm font-medium text-gray-500 uppercase tracking-wider">{product.unit}</span>
                 </div>
               </div>
 
